@@ -12,38 +12,38 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Melita =====
-[1]Melita      |07:47:50 | 01-01-2027| login OK @melitaadeline | score=5280 rank=689
-[1]Melita      |07:47:50 | 01-01-2027| serverTime=2027-01-01T07:47:49.000Z local=2027-01-01T07:47:50.517Z
+[1]Melita      |07:24:07 | 02-01-2027| login OK @melitaadeline | score=5320 rank=676
+[1]Melita      |07:24:07 | 02-01-2027| serverTime=2027-01-02T07:24:07.000Z local=2027-01-02T07:24:07.370Z
 --> [1]Melita menjalankan: Claim Daily
-[1]Melita      |07:47:52 | 01-01-2027| daily: OK +10 poin score=5290
+[1]Melita      |07:24:08 | 02-01-2027| daily: OK +10 poin score=5330
 --> [1]Melita menjalankan: Auto All Tasks (3 pending)
-[1]Melita      |07:47:53 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/melitaadeline/status/2138904525825898778
-[1]Melita      |07:47:53 | 01-01-2027| delay 10s...
-[1]Melita      |07:48:05 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/melitaadeline/status/2138904532322026062
-[1]Melita      |07:48:05 | 01-01-2027| delay 10s...
-[1]Melita      |07:48:17 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/melitaadeline/status/2138904678961326790
-[1]Melita      |07:48:17 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Melita      |07:48:18 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/melitaadeline/status/2138904723953508437
+[1]Melita      |07:24:09 | 02-01-2027| [1/3] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/melitaadeline/status/2139260923267256083
+[1]Melita      |07:24:09 | 02-01-2027| delay 10s...
+[1]Melita      |07:24:21 | 02-01-2027| [2/3] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/melitaadeline/status/2139261226161089606
+[1]Melita      |07:24:21 | 02-01-2027| delay 10s...
+[1]Melita      |07:24:32 | 02-01-2027| [3/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/melitaadeline/status/2139260992250005359
+[1]Melita      |07:24:32 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Melita      |07:24:33 | 02-01-2027| [1/1] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139170230232654 | proof=https://x.com/melitaadeline/status/2139261199280525949
 --> [1]Melita menjalankan: Watch Anime
-[1]Melita      |07:48:18 | 01-01-2027| watch: semua video sudah completed
+[1]Melita      |07:24:33 | 02-01-2027| watch: semua video sudah completed
 --> [1]Melita menjalankan: Read Article
-[1]Melita      |07:48:20 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Melita      |07:48:20 | 01-01-2027| mint eligibility: {"userId":"1748151597136478208","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@melitaadelinee","status":"submitted","revision":"63eb915f-e613-49aa-b62f-354599c
-[1]Melita      |07:48:20 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Melita      |07:24:34 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Melita      |07:24:35 | 02-01-2027| mint eligibility: {"userId":"1748151597136478208","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@melitaadelinee","status":"submitted","revision":"63eb915f-e613-49aa-b62f-354599c
+[1]Melita      |07:24:35 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Melita menjalankan: Quiz Anime
 --> [1]Melita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Melita      |07:48:22 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Melita      |07:48:22 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Melita      |07:48:22 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Melita      |07:48:22 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Melita      |07:24:36 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Melita      |07:24:36 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Melita      |07:24:36 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Melita      |07:24:36 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Melita menjalankan: Claim Missions
-[1]Melita      |07:48:22 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Melita      |07:48:22 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Melita      |07:48:22 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Melita      |07:24:36 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Melita      |07:24:36 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Melita      |07:24:36 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Melita menjalankan: Check Eligibility
 
 --- eligibility [1]Melita ---
-  @melitaadeline | score=5280 rank=689
+  @melitaadeline | score=5320 rank=676
   tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -55,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Melita menjalankan: Read Manga
-[1]Melita      |07:48:24 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Melita      |07:24:38 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Melita menjalankan: Get Gift
-[1]Melita      |07:48:26 | 01-01-2027| gift: 3/12 belum diterima
-[1]Melita      |07:48:27 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melita      |07:48:30 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melita      |07:48:32 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melita      |07:24:40 | 02-01-2027| gift: 3/12 belum diterima
+[1]Melita      |07:24:40 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melita      |07:24:42 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melita      |07:24:45 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Melita menjalankan: Setup Profile
-[1]Melita      |07:48:35 | 01-01-2027| profile: bio="https://x.com/melitaadeline" fav=amato rewardAt=1791706616
-[1]Melita      |07:48:35 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Melita      |07:24:47 | 02-01-2027| profile: bio="https://x.com/melitaadeline" fav=amato rewardAt=1791706616
+[1]Melita      |07:24:47 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Melita menjalankan: Bind Wallet
-[1]Melita      |07:48:35 | 01-01-2027| wallet: sudah terikat 4JL9mHbkPH... (solana)
+[1]Melita      |07:24:48 | 02-01-2027| wallet: sudah terikat 4JL9mHbkPH... (solana)
 
 == RINGKASAN ==
 - Melita: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
